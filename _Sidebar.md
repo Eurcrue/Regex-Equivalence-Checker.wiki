@@ -8,7 +8,7 @@
     * [Results](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/Getting-Started#results) 
         * [Sources of Error](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/Getting-Started#sources-of-error)
 * [**The Alphabet**](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet)
-    * [What is the Alphabet?](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#what-is-the-alphabet%3F)
+    * [What is the Alphabet?](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#what-is-the-alphabet)
     * [The Alphabet Menu](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#the-alphabet-menu)
         * [Viewing the Alphabet](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#viewing-the-alphabet)
         * [Editing the Alphabet](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#editing-the-alphabet)
