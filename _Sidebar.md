@@ -2,14 +2,14 @@
     * [Definition](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/What-is-a-Regular-Expression%3F#definition)
     * [Operations](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/What-is-a-Regular-Expression%3F#operations)
         * [Precedence](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/What-is-a-Regular-Expression%3F#precedence)
-    * Equality(https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/What-is-a-Regular-Expression%3F#equality)
+    * [Equality](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/What-is-a-Regular-Expression%3F#equality)
 * [**Getting Started**](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/Getting-Started)
     * [Syntax](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/Getting-Started#syntax) 
     * [Results](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/Getting-Started#results) 
         * [Sources of Error](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/Getting-Started#sources-of-error)
 * [**The Alphabet**](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet)
-    * What is the Alphabet?
-    * The Alphabet Menu
-        * Viewing the Alphabet
-        * Editing the Alphabet
-        * Special Characters
+    * [What is the Alphabet?](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#what-is-the-alphabet%3F)
+    * [The Alphabet Menu](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#the-alphabet-menu)
+        * [Viewing the Alphabet](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#viewing-the-alphabet)
+        * [Editing the Alphabet](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#editing-the-alphabet)
+        * [Special Characters](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet#special-characters)
