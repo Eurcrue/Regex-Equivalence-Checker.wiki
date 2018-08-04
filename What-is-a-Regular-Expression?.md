@@ -1,5 +1,5 @@
 ## Definition
-A Regular Expression is a pattern that a certain string either matches or not. Typically it is used to search for strings with a certain pattern. Formally a Regular Expression is one of these six things:
+A Regular Expression is a pattern that a certain string either matches or does not. Typically it is used to search for strings with a certain pattern. Formally a Regular Expression is one of these six things:
 1. _a_ from some alphabet
 2. _~_ an empty string
 3. a null set
