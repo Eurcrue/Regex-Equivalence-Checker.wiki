@@ -6,7 +6,7 @@
 * [**Getting Started**](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/Getting-Started)
     * Syntax
     * Results
-        *Sources of Error
+        * Sources of Error
 * [**The Alphabet**](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/The-Alphabet)
     * What is the Alphabet?
     * The Alphabet Menu
