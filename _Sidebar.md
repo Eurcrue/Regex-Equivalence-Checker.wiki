@@ -1,7 +1,7 @@
 * [**What is a Regular Expression?**](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/What-is-a-Regular-Expression%3F)
-    * Definition
-    * Operations
-        * Precedence
+    * [Definition](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/What-is-a-Regular-Expression%3F#definition)
+    * [Operations](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/What-is-a-Regular-Expression%3F#operations)
+        * [Precedence](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/What-is-a-Regular-Expression%3F#precedence)
     * Equality
 * [**Getting Started**](https://github.com/Eurcrue/Regex-Equivalence-Checker/wiki/Getting-Started)
     * Syntax
