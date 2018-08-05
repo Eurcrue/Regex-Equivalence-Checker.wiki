@@ -18,7 +18,7 @@ There are other operations such as **complement** and **intersection**, but thes
 
 ### Precedence
 
-There is an order of operations for regex. Consider the four regex `a|bc`, `(a|b)c`,`bc*`, `a|bc*`. The order of operations begin with parentheses. Whatever is in parentheses come first. So the regex `(a|b)c` would match strings whose first character is `a` or `b` and whose second character is `c`. The next in the order is **Kleene star**. So the regex `bc*`, will match strings that begin with the character `b` and is followed by any number of `c`'s. After **Kleene star** is **concatenation**, which means that everything precedes **union**. So the regex `a|bc`, would match exactly two strings: `a` or `bc`. And the regex `a|bc*`, would match exactly `a` and what `bc*` matches.
+There is an order of operations for regex. Consider the four regex `a|bc`, `(a|b)c`,`bc*`, `and a|bc*`. The order of operations begin with parentheses. Whatever is in parentheses come first. So the regex `(a|b)c` would match strings whose first character is `a` or `b` and whose second character is `c`. The next in the order is **Kleene star**. So the regex `bc*`, will match strings that begin with the character `b` and is followed by any number of `c`'s. After **Kleene star** is **concatenation**, which means that everything precedes **union**. So the regex `a|bc`, would match exactly two strings: `a` or `bc`. And the regex `a|bc*`, would match exactly `a` and what `bc*` matches.
 
 ## Equality
 
