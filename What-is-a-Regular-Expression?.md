@@ -8,11 +8,11 @@ A Regular Expression is a pattern that a certain string either matches or does n
 6. _R<sub>1</sub><sup>*</sup>_ a Kleene star of a Regular Expression
 
 ## Operations
-There are three operations that are discussed in the definition. The first operation is called **union**. If Regular Expressions (in short regex) are thought of as a pattern, a **union** of two regex means "or." It is denoted by `|`. So the regex `a|b` can be thought of as match strings that are `a` or `b`. 
+There are three operations that are discussed in the definition. The first operation is called **union**. If Regular Expressions (in short regex) are thought of as a pattern, a **union** of two regex means "or." It is denoted by `|`. So the regex `a|b` can be thought of as strings that are `a` or`b`. 
 
-The next mentioned operation is called **concatenation**. **Concatenation** is just a fancy way of saying "put together." It is denoted by putting two regex next to each other (This program also accepts denoting **concatenation** with a `.`). So if you have the regex `(a|b)` and the regex `(c|d)`, then the regex `(a|b)(c|d)`, just searches for a string where the first character is `a` or `b`, and the second character is `c` or `d`.
+The next operation is called **concatenation**. **Concatenation** is just a fancy way of saying "put together." It is denoted by putting two regex next to each other (This program also accepts denoting **concatenation** with a `.`). So if you have the regex `(a|b)` and the regex `(c|d)`, then the regex `(a|b)(c|d)`, just searches for a string where the first character is `a` or `b`, and the second character is `c` or `d`.
 
-The last operation is called a **Kleene star**. A **Kleene star** means that the regex can be repeated as many times. It is denoted by `*`. So if you have the regex `a*`, it will match a string with however many `a`. But the entire regex is repeated under a **Kleene star**. That means if you have `(aa)*`, it will match a string with an even number of `a`. And if you have `(a|b)*`, it will match a string whose characters are `a` or `b`.
+The last operation is called a **Kleene star**. A **Kleene star** means that the regex can be repeated as many times. It is denoted by `*`. So if you have the regex `a*`, it will match a string with however many `a`s. But the entire regex is repeated under a **Kleene star**. That means if you have `(aa)*`, it will match a string with an even number of `a`. And if you have `(a|b)*`, it will match a string whose characters are `a` or `b`.
 
 There are other operations such as **complement** and **intersection**, but these three are the only ones that are accepted by the program. 
 
