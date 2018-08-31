@@ -14,7 +14,7 @@ The next operation is called **concatenation**. **Concatenation** is just a fanc
 
 The last operation is called a **Kleene star**. A **Kleene star** means that the regex can be repeated as many times. It is denoted by `*`. So if you have the regex `a*`, it will match strings with any number of `a`'s. But the entire regex is repeated under a **Kleene star**. That means if you have `(aa)*`, it will match strings with an even number of `a`'s. And if you have `(a|b)*`, it will match strings whose characters are `a` or `b`.
 
-There are other operations such as **complement** and **intersection**, but they are not included in the program. The five operations in the program are the three that are part of the definition, the `+` operator (`[regex]+ = `[regex][regex]*`), and the `?` operator (`[regex]? = [regex]|~`, where `~` is the empty string).
+There are other operations such as **complement** and **intersection**, but they are not included in the program. The five operations in the program are the three that are part of the definition, the `+` operator (`[regex]+ = `[regex][regex]*`), and the `?` operator (`[regex]? = [regex]|~` , where `~` is the empty string).
 
 ### Precedence
 
